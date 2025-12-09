@@ -1,5 +1,7 @@
 #! /usr/bin/env python3
 
+import os
+import pathlib
 import random
 import subprocess
 
@@ -107,6 +109,8 @@ for i in range(
 
 source += postamble
 
+if not os.path.exists("cards.tex"):
+    pathlib.Path("cards.tex").touch()
 
 with open("cards.tex", "r+") as f:
     f.truncate(0)
