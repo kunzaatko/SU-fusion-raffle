@@ -13,7 +13,7 @@ number_of_cards = input()
 postamble = r"""
 \end{document}"""
 
-preamble = r"""\documentclass[tombola,grid]{flashcards}
+preamble = r"""\documentclass[raffle,grid]{flashcards}
 \usepackage{wasysym}
 \usepackage{graphicx}
 
