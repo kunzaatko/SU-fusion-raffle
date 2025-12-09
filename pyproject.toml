@@ -1,0 +1,7 @@
+[project]
+name = "tombola"
+version = "0.1.0"
+description = "Skript na generování lístků do tomboly na Fúzi (ples) SU FJFI."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
