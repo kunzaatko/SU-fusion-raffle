@@ -4,7 +4,7 @@ Spuštěním se vygenerují výherní kartičky, kartičky do hlavní části to
 kartičky.
 
 ## Prerekvizity
-- [`tectonic`](https://github.com/tectonic-typesetting/tectonic) - pro kompilaci $\LaTeX$u
+- [`tectonic`](https://github.com/tectonic-typesetting/tectonic) - pro kompilaci LaTeXu
 - [`uv`](https://github.com/astral-sh/uv) - spouštění skriptu a python environment
 
 ## Instalace a spuštění
@@ -20,4 +20,6 @@ Výstup je `cards.pdf` kde jsou vygenerované kartičky.
  - `raffle.cfg` - Nastavení velikostí kartiček a počet kartiček na stránku.
  - `losing-card-phrases.txt` - Fráze které se náhodně přidávají na nevýherní kartičky. Každá fráze na jednu řádku.
 
-
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/3bf7d025-fead-40b9-9c22-e270cc708452" alt="Showcase GIF" style="width: 80%">
+</p>
