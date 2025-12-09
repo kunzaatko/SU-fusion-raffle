@@ -4,6 +4,7 @@ Spuštěním se vygenerují výherní kartičky, kartičky do hlavní části to
 kartičky.
 
 ## Prerekvizity
+- `git`
 - [`tectonic`](https://github.com/tectonic-typesetting/tectonic) - pro kompilaci LaTeXu
 - [`uv`](https://github.com/astral-sh/uv) - spouštění skriptu a python environment
 
