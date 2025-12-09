@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+cards.pdf
+cards.tex
+cards_hat.pdf
+cards_main_raffle.pdf
+cards_rest.pdf
+cards_test.pdf
+demo.mp4
